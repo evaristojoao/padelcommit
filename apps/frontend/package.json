@@ -1,0 +1,8 @@
+{
+  "name": "@padelcommit/frontend",
+  "private": true,
+  "version": "0.0.0",
+  "devDependencies": {
+    "sass": "^1.105.0"
+  }
+}
