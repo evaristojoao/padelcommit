@@ -19,5 +19,10 @@ app.listen(port, () => {
 
 app.get('/api/players/:id', (req, res) => {
   const player = players.find((player) => player.id === Number(req.params.id));
+
+  if (!player) {
+    return res.status(404).send('Player not found'); 
+  }
+
   res.json(player);
 });
