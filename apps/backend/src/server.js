@@ -17,12 +17,29 @@ app.listen(port, () => {
   console.log(`Server running at http://localhost:${port}`);
 });
 
+let nextId = Math.max(...players.map((player) => player.id)) + 1;
+
 app.get('/api/players/:id', (req, res) => {
   const player = players.find((player) => player.id === Number(req.params.id));
 
   if (!player) {
-    return res.status(404).send('Player not found'); 
+    return res.status(404).send('Player not found');
   }
 
   res.json(player);
+});
+
+app.get('/api/players', (req, res) => {
+  res.json(players);
+});
+
+app.post('/api/players', (req, res) => {
+  const newPlayer = {
+    id: nextId++,
+    name: req.body.name,
+  };
+
+  players.push(newPlayer);
+
+  res.status(201).json(newPlayer);
 });
