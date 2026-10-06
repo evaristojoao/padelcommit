@@ -51,7 +51,6 @@ app.put('/api/players/:id', (req, res) => {
     return res.status(404).send('Player not found.');
   }
 
-  player.id = req.body.id;
   player.name = req.body.name;
 
   res.status(200).json(player);
