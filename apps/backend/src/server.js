@@ -55,3 +55,16 @@ app.put('/api/players/:id', (req, res) => {
 
   res.status(200).json(player);
 });
+
+app.delete('/api/players/:id', (req, res) => {
+  const player = players.findIndex(
+    (player) => player.id === Number(req.params.id),
+  );
+
+  if (player === -1) {
+    return res.status(404).send('Player not found.');
+  }
+
+  players.splice(player, 1);
+  return res.status(200).json({ message: 'Player removed.' });
+});
