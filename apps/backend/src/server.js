@@ -52,12 +52,17 @@ app.post('/api/players', (req, res) => {
 
 app.put('/api/players/:id', (req, res) => {
   const player = players.find((player) => player.id === Number(req.params.id));
+  const name = req.body.name;
 
   if (!player) {
     return res.status(404).json({ message: 'Player not found.' });
   }
 
-  player.name = req.body.name;
+  if (typeof name !== 'string' || name.trim().length === 0) {
+    return res.status(400).json({ message: 'Please insert the name.' });
+  }
+
+  player.name = name.trim();
 
   res.status(200).json(player);
 });
