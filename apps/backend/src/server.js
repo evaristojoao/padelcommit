@@ -34,9 +34,15 @@ app.get('/api/players', (req, res) => {
 });
 
 app.post('/api/players', (req, res) => {
+  const name = req.body.name;
+
+  if (typeof name !== 'string' || name.trim().length === 0 ) {
+    return res.status(400).json({ message: 'Please insert the name.' });
+  }
+
   const newPlayer = {
     id: nextId++,
-    name: req.body.name,
+    name: name,
   };
 
   players.push(newPlayer);
