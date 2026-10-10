@@ -23,7 +23,7 @@ app.get('/api/players/:id', (req, res) => {
   const player = players.find((player) => player.id === Number(req.params.id));
 
   if (!player) {
-    return res.status(404).send('Player not found.');
+    return res.status(404).json('Player not found.');
   }
 
   res.json(player);
@@ -48,7 +48,7 @@ app.put('/api/players/:id', (req, res) => {
   const player = players.find((player) => player.id === Number(req.params.id));
 
   if (!player) {
-    return res.status(200).json({ message: 'Player removed.' });
+    return res.status(404).json({ message: 'Player not found.' });
   }
 
   player.name = req.body.name;
@@ -62,9 +62,8 @@ app.delete('/api/players/:id', (req, res) => {
   );
 
   if (player === -1) {
-    return res.status(404).send('Player not found.');
+    return res.status(404).json({ message: 'Player not found.' });
   }
-
   players.splice(player, 1);
   return res.status(200).json({ message: 'Player removed.' });
 });
