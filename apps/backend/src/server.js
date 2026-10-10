@@ -42,7 +42,7 @@ app.post('/api/players', (req, res) => {
 
   const newPlayer = {
     id: nextId++,
-    name: name,
+    name: name.trim(),
   };
 
   players.push(newPlayer);
