@@ -29,7 +29,7 @@ app.get('/api/players/:id', (req, res) => {
   res.json(player);
 });
 
-app.get('/api/players', (req, res) => {
+app.get('/api/players', (_req, res) => {
   res.json(players);
 });
 
