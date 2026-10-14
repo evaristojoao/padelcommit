@@ -36,7 +36,10 @@ playersRouter.post('/', (req, res) => {
   const name = req.body.name;
 
   if (typeof name !== 'string' || name.trim().length === 0) {
-    return res.status(400).json({ message: 'Please insert the name.' });
+    const error = new Error('Please insert the name.');
+    error.status = 400;
+
+    throw error;
   }
 
   const newPlayer = {
@@ -54,11 +57,17 @@ playersRouter.put('/:id', (req, res) => {
   const name = req.body.name;
 
   if (!player) {
-    return res.status(404).json({ message: 'Player not found.' });
+    const error = new Error('Player not found!');
+    error.status = 404;
+
+    throw error;
   }
 
   if (typeof name !== 'string' || name.trim().length === 0) {
-    return res.status(400).json({ message: 'Please insert the name.' });
+    const error = new Error('Please insert the name.');
+    error.status = 400;
+
+    throw error;
   }
 
   player.name = name.trim();
@@ -72,10 +81,18 @@ playersRouter.delete('/:id', (req, res) => {
   );
 
   if (player === -1) {
-    return res.status(404).json({ message: 'Player not found.' });
+    const error = new Error('Player not found!');
+    error.status = 404;
+
+    throw error;
   }
+
   players.splice(player, 1);
-  return res.status(200).json({ message: 'Player removed.' });
+
+  const error = new Error('Player removed!');
+  error.status = 200;
+
+  throw error;
 });
 
 export default playersRouter;
