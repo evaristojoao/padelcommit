@@ -13,16 +13,27 @@ const players = [
   },
 ];
 
+const createPlayerNotFoundError = () => {
+  const error = new Error('Player not found!');
+  error.status = 404;
+
+  return error;
+};
+
+const createPlayerNotNameError = () => {
+  const error = new Error('Please insert the player name.');
+  error.status = 400;
+
+  return error;
+};
+
 let nextId = Math.max(...players.map((player) => player.id)) + 1;
 
 playersRouter.get('/:id', (req, res) => {
   const player = players.find((player) => player.id === Number(req.params.id));
 
   if (!player) {
-    const error = new Error('Player not found.');
-    error.status = 404;
-
-    throw error;
+    throw createPlayerNotFoundError();
   }
 
   res.json(player);
@@ -36,10 +47,7 @@ playersRouter.post('/', (req, res) => {
   const name = req.body.name;
 
   if (typeof name !== 'string' || name.trim().length === 0) {
-    const error = new Error('Please insert the name.');
-    error.status = 400;
-
-    throw error;
+    throw createPlayerNotNameError();
   }
 
   const newPlayer = {
@@ -57,17 +65,11 @@ playersRouter.put('/:id', (req, res) => {
   const name = req.body.name;
 
   if (!player) {
-    const error = new Error('Player not found!');
-    error.status = 404;
-
-    throw error;
+    throw createPlayerNotFoundError();
   }
 
   if (typeof name !== 'string' || name.trim().length === 0) {
-    const error = new Error('Please insert the name.');
-    error.status = 400;
-
-    throw error;
+    throw createPlayerNotNameError();
   }
 
   player.name = name.trim();
@@ -81,18 +83,12 @@ playersRouter.delete('/:id', (req, res) => {
   );
 
   if (player === -1) {
-    const error = new Error('Player not found!');
-    error.status = 404;
-
-    throw error;
+    throw createPlayerNotFoundError();
   }
 
   players.splice(player, 1);
 
-  const error = new Error('Player removed!');
-  error.status = 200;
-
-  throw error;
+  res.status(200).json({ message: 'Player removed.' });
 });
 
 export default playersRouter;
