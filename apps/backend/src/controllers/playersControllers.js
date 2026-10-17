@@ -1,5 +1,5 @@
 import {
-  addPlayerService,
+  createPlayerService,
   getPlayerByIdService,
   removePlayerService,
   getPlayersService,
@@ -18,9 +18,9 @@ export const getPlayerById = (req, res) => {
   res.json(player);
 };
 
-export const addPlayer = (req, res) => {
+export const createPlayer = (req, res) => {
   const name = req.body.name;
-  const newPlayer = addPlayerService(name);
+  const newPlayer = createPlayerService(name);
 
   res.status(201).json(newPlayer);
 };

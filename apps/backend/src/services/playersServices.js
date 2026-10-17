@@ -37,7 +37,7 @@ export const getPlayerByIdService = (id) => {
   return player;
 };
 
-export const addPlayerService = (name) => {
+export const createPlayerService = (name) => {
   if (typeof name !== 'string' || name.trim().length === 0) {
     throw createPlayerNotNameError();
   }

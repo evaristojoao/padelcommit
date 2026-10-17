@@ -1,6 +1,6 @@
 import express from 'express';
 import {
-  addPlayer,
+  createPlayer,
   getPlayerById,
   getPlayers,
   removePlayer,
@@ -11,7 +11,7 @@ const playersRouter = express.Router();
 
 playersRouter.get('/:id', getPlayerById);
 playersRouter.get('/', getPlayers);
-playersRouter.post('/', addPlayer);
+playersRouter.post('/', createPlayer);
 playersRouter.put('/:id', updatePlayer);
 playersRouter.delete('/:id', removePlayer);
 
