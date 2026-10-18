@@ -16,6 +16,10 @@ export const getPlayersModel = () => players;
 export const getPlayerByIdModel = (id) => {
   const player = players.find((player) => player.id === Number(id));
 
+  if (!player) {
+    return null;
+  }
+
   return player;
 };
 
