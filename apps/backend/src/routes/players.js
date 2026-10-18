@@ -9,8 +9,8 @@ import {
 
 const playersRouter = express.Router();
 
-playersRouter.get('/:id', getPlayerById);
 playersRouter.get('/', getPlayers);
+playersRouter.get('/:id', getPlayerById);
 playersRouter.post('/', createPlayer);
 playersRouter.put('/:id', updatePlayer);
 playersRouter.delete('/:id', removePlayer);
