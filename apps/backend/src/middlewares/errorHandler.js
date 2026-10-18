@@ -3,7 +3,9 @@ const errorHandler = function (err, _req, res, _next) {
 
   console.error(err);
 
-  return res.status(statusCode).json({ message: err.message } || 'Internal Server Error');
+  return res
+    .status(statusCode)
+    .json({ message: err.message || 'Internal Server Error' });
 };
 
 export default errorHandler;
