@@ -1,15 +1,24 @@
-# macOS settings file 
+
+# macOS
 .DS_Store
 
-# Contains all your dependencies
-node_modules
+# Dependencies
+node_modules/
 
-# Replace as required with your build location
-/build
+# Build output
+/build/
+dist/
 
-# Deal with environment files
+# Environment variables
 .env
 .env.*
+!.env.example
 
-# Visual Studio Code configuration
+# Logs
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Visual Studio Code
 .vscode/
