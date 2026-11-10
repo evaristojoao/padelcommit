@@ -1,4 +1,3 @@
-
 @use "sass:map";
 
 $colors: (
@@ -22,8 +21,8 @@ $spacing: (
 );
 
 $font-family: (
-  "sans": "Manrope, sans-serif",
-  "serif": "Cormorant Garamond, serif"
+  "sans": ("Manrope", sans-serif),
+  "serif": ("Cormorant Garamond", serif)
 );
 
 $font-sizes: (
