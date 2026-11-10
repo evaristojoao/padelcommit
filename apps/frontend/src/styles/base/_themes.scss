@@ -1,0 +1,38 @@
+@use "sass:map";
+@use "../abstracts/tokens" as tokens;
+
+
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+
+  --color-background: #{map.get(tokens.$colors, "white")};
+  --color-surface: #{map.get(tokens.$colors, "white")};
+  --color-surface-secondary: #{map.get(tokens.$colors, "gray-100")};
+
+  --color-text-primary: #{map.get(tokens.$colors, "navy-900")};
+  --color-text-secondary: #{map.get(tokens.$colors, "gray-600")};
+
+  --color-border: #e1e5e9;
+
+  --color-primary: #{map.get(tokens.$colors, "blue-600")};
+  --color-primary-hover: #{map.get(tokens.$colors, "blue-700")};
+  --color-primary-text: #{map.get(tokens.$colors, "white")};
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --color-background: #0b1422;
+  --color-surface: #111c30;
+  --color-surface-secondary: #192941;
+
+  --color-text-primary: #{map.get(tokens.$colors, "white")};
+  --color-text-secondary: #b3c0d1;
+
+  --color-border: #30415a;
+
+  --color-primary: #2563eb;
+  --color-primary-hover: #3b82f6;
+  --color-primary-text: #{map.get(tokens.$colors, "white")};
+}

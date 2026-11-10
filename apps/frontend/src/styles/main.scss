@@ -1,7 +1,2 @@
-$primary-color: #16a34a;
-
-body {
-  background-color: #f0fdf4;
-  color: #166534;
-  font-family: Arial, sans-serif;
-}
+@use "base/themes";
+@use "base/base";
