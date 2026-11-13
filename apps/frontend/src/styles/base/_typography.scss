@@ -1,0 +1,107 @@
+@use "../abstracts" as *;
+
+// BASE TYPOGRAPHY
+
+body {
+  font-family: $font-family-sans;
+  font-size: $font-size-md;
+  font-weight: $font-weight-regular;
+  line-height: $line-height-normal;
+  color: var(--color-text-primary);
+}
+
+// HEADINGS
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: $font-family-display;
+  font-weight: $font-weight-medium;
+  line-height: $line-height-tight;
+  color: var(--color-text-primary);
+}
+
+h1 {
+  font-size: $font-size-5xl;
+}
+
+h2 {
+  font-size: $font-size-4xl;
+}
+
+h3 {
+  font-size: $font-size-3xl;
+}
+
+h4 {
+  font-size: $font-size-2xl;
+}
+
+h5 {
+  font-size: $font-size-xl;
+}
+
+h6 {
+  font-size: $font-size-lg;
+}
+
+// TEXT ELEMENTS
+
+p {
+  font-family: $font-family-sans;
+  font-size: $font-size-md;
+  line-height: $line-height-normal;
+  color: var(--color-text-secondary);
+}
+
+small {
+  font-size: $font-size-sm;
+  color: var(--color-text-muted);
+}
+
+// LINKS
+
+a {
+  font-family: $font-family-sans;
+  color: var(--color-accent);
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+// LISTS
+
+ul,
+ol {
+  font-family: $font-family-sans;
+  font-size: $font-size-md;
+  line-height: $line-height-normal;
+  color: var(--color-text-secondary);
+}
+
+// FORM ELEMENTS
+
+button,
+input,
+textarea,
+select {
+  font-family: $font-family-sans;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+button {
+  font-weight: $font-weight-semibold;
+}
+
+input,
+textarea,
+select {
+  font-weight: $font-weight-regular;
+  color: var(--color-text-primary);
+}
