@@ -1,37 +1,36 @@
 @use "sass:map";
 @use "../abstracts/tokens" as tokens;
 
-[data-theme="light"] {
-  color-scheme: light;
-
-  --color-background: #{map.get(tokens.$colors, "white")};
-  --color-surface: #{map.get(tokens.$colors, "white")};
-  --color-surface-secondary: #{map.get(tokens.$colors, "gray-100")};
-
-  --color-text-primary: #{map.get(tokens.$colors, "navy-900")};
-  --color-text-secondary: #{map.get(tokens.$colors, "gray-600")};
-
-  --color-border: #e1e5e9;
-
-  --color-primary: #{map.get(tokens.$colors, "blue-600")};
-  --color-primary-hover: #{map.get(tokens.$colors, "blue-700")};
-  --color-primary-text: #{map.get(tokens.$colors, "white")};
-}
+// DARK THEME (default)
+// TO DO: Implement light theme 
 
 :root,
 [data-theme="dark"] {
   color-scheme: dark;
 
+  // Backgrounds
   --color-background: #0b1422;
   --color-surface: #111c30;
-  --color-surface-secondary: #192941;
+  --color-surface-elevated: #192941;
 
+  // Brand (no dark, a primária é mais clara para contrastar com o navy)
+  --color-primary: #3b82f6;
+  --color-primary-hover: #60a5fa;
+  --color-primary-text: #0b1422;
+  --color-accent: #60a5fa;
+
+  // Text
   --color-text-primary: #{map.get(tokens.$colors, "white")};
   --color-text-secondary: #b3c0d1;
+  --color-text-muted: #94a3b8;
 
+  // Borders
   --color-border: #30415a;
+  --color-border-subtle: #1e354b;
 
-  --color-primary: #2563eb;
-  --color-primary-hover: #3b82f6;
-  --color-primary-text: #{map.get(tokens.$colors, "white")};
+  // Semantic
+  --color-success: #22c55e;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+  --color-info: #38bdf8;
 }

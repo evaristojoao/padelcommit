@@ -1,4 +1,6 @@
+@use "sass:map";
 @use "../abstracts" as *;
+@use "../abstracts/tokens" as tokens;
 
 // BASE TYPOGRAPHY
 
@@ -48,6 +50,14 @@ h6 {
   font-size: $font-size-lg;
 }
 
+// EDITORIAL HEADING
+
+.heading-editorial {
+  font-family: map.get(tokens.$font-family, "serif");
+  font-style: italic;
+  font-weight: 500;
+}
+
 // TEXT ELEMENTS
 
 p {
@@ -84,7 +94,7 @@ ol {
   color: var(--color-text-secondary);
 }
 
-// FORM ELEMENTS
+// FORM TYPOGRAPHY
 
 button,
 input,
