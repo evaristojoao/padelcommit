@@ -1,16 +1,18 @@
 @use "../abstracts" as *;
 
 // BASE TYPOGRAPHY
+// Font settings only. Colors that come from the theme live in _base.scss.
+// Everything set on body is inherited by its children.
 
 body {
   font-family: $font-family-sans;
   font-size: $font-size-md;
   font-weight: $font-weight-regular;
   line-height: $line-height-normal;
-  color: var(--color-text-primary);
 }
 
 // HEADINGS
+// Shared rules first, then the display font only where the mockup uses it.
 
 h1,
 h2,
@@ -18,10 +20,16 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: $font-family-display;
-  font-weight: $font-weight-medium;
+  font-weight: $font-weight-semibold;
   line-height: $line-height-tight;
-  color: var(--color-text-primary);
+}
+
+// h1 and h2: editorial titles (greeting, section titles)
+h1,
+h2 {
+  font-family: $font-family-display;
+  font-style: italic; // only italic faces of Cormorant are loaded
+  font-weight: $font-weight-medium;
 }
 
 h1 {
@@ -49,6 +57,7 @@ h6 {
 }
 
 // EDITORIAL HEADING
+// Editorial style for elements that are not h1/h2 (e.g. the wordmark).
 
 .heading-editorial {
   font-family: $font-family-display;
@@ -56,12 +65,22 @@ h6 {
   font-weight: $font-weight-medium;
 }
 
+// LABEL
+// Small uppercase text
+
+.label {
+  font-size: $font-size-xs;
+  font-weight: $font-weight-semibold;
+  letter-spacing: $letter-spacing-wider;
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+}
+
 // TEXT ELEMENTS
 
-p {
-  font-family: $font-family-sans;
-  font-size: $font-size-md;
-  line-height: $line-height-normal;
+p,
+ul,
+ol {
   color: var(--color-text-secondary);
 }
 
@@ -73,7 +92,6 @@ small {
 // LINKS
 
 a {
-  font-family: $font-family-sans;
   color: var(--color-accent);
   text-decoration: none;
 
@@ -82,26 +100,8 @@ a {
   }
 }
 
-// LISTS
-
-ul,
-ol {
-  font-family: $font-family-sans;
-  font-size: $font-size-md;
-  line-height: $line-height-normal;
-  color: var(--color-text-secondary);
-}
-
-// FORM TYPOGRAPHY
-
-button,
-input,
-textarea,
-select {
-  font-family: $font-family-sans;
-  font-size: inherit;
-  line-height: inherit;
-}
+// FORM ELEMENTS
+// Font inheritance is handled by `font: inherit` in _reset.scss.
 
 button {
   font-weight: $font-weight-semibold;
@@ -110,6 +110,5 @@ button {
 input,
 textarea,
 select {
-  font-weight: $font-weight-regular;
   color: var(--color-text-primary);
 }

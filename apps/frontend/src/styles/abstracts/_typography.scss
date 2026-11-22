@@ -29,3 +29,9 @@ $font-weight-bold: 700;
 $line-height-tight: 1.2;
 $line-height-normal: 1.5;
 $line-height-relaxed: 1.75;
+
+// LETTER SPACING (in em, so it scales with each element's font size)
+
+$letter-spacing-normal: 0;
+$letter-spacing-wide: 0.1em;
+$letter-spacing-wider: 0.2em;
