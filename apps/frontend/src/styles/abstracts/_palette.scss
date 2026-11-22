@@ -1,0 +1,32 @@
+// PALETTE — primitive colors
+// Raw values, without specific meaning. Do not use directly in components:
+// always use the semantic tokens (--color-*) defined in base/_themes.scss.
+
+// Neutrals
+$white: #ffffff;
+$ink: #192129; // "Navy 900" from the mockup, reserved for text in the light theme
+$gray-100: #f5f6f7;
+$gray-600: #66717d;
+
+// Navy (backgrounds and borders in the dark theme)
+$navy-950: #0b1422;
+$navy-900: #111c30;
+$navy-800: #192941;
+$navy-700: #1e354b;
+$navy-600: #30415a;
+
+// Slate (secondary text in the dark theme)
+$slate-300: #b3c0d1;
+$slate-400: #94a3b8;
+
+// Blue (brand)
+$blue-400: #60a5fa;
+$blue-500: #3b82f6;
+$blue-600: #2563eb;
+$blue-700: #1e40af;
+
+// Semantics
+$green-500: #22c55e;
+$amber-500: #f59e0b;
+$red-500: #ef4444;
+$sky-400: #38bdf8;

@@ -1,6 +1,4 @@
-@use "sass:map";
 @use "../abstracts" as *;
-@use "../abstracts/tokens" as tokens;
 
 // BASE TYPOGRAPHY
 
@@ -53,9 +51,9 @@ h6 {
 // EDITORIAL HEADING
 
 .heading-editorial {
-  font-family: map.get(tokens.$font-family, "serif");
+  font-family: $font-family-display;
   font-style: italic;
-  font-weight: 500;
+  font-weight: $font-weight-medium;
 }
 
 // TEXT ELEMENTS

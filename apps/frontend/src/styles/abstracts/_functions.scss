@@ -1,0 +1,8 @@
+@use "sass:math";
+
+$base-font-size: 16px;
+
+// Converts px to rem: to-rem(24px) → 1.5rem
+@function to-rem($px) {
+  @return math.div($px, $base-font-size) * 1rem;
+}

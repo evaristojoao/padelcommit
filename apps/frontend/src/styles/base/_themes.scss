@@ -1,36 +1,46 @@
-@use "sass:map";
-@use "../abstracts/tokens" as tokens;
+@use "../abstracts" as *;
+
+// THEMES
+// Semantic tokens: everything that changes with the theme (colors and shadows).
+// Values always come from the palette (abstracts/_palette.scss), never from raw hex.
 
 // DARK THEME (default)
-// TO DO: Implement light theme 
+// The light theme will be added later with [data-theme="light"].
 
 :root,
 [data-theme="dark"] {
   color-scheme: dark;
 
   // Backgrounds
-  --color-background: #0b1422;
-  --color-surface: #111c30;
-  --color-surface-elevated: #192941;
+  --color-background: #{$navy-950};
+  --color-surface: #{$navy-900};
+  --color-surface-elevated: #{$navy-800};
 
-  // Brand (no dark, a primária é mais clara para contrastar com o navy)
-  --color-primary: #3b82f6;
-  --color-primary-hover: #60a5fa;
-  --color-primary-text: #0b1422;
-  --color-accent: #60a5fa;
+  // Brand (lighter primary in dark mode for contrast against navy)
+  --color-primary: #{$blue-500};
+  --color-primary-hover: #{$blue-400};
+  --color-primary-text: #{$navy-950};
+  --color-accent: #{$blue-400};
 
   // Text
-  --color-text-primary: #{map.get(tokens.$colors, "white")};
-  --color-text-secondary: #b3c0d1;
-  --color-text-muted: #94a3b8;
+  --color-text-primary: #{$white};
+  --color-text-secondary: #{$slate-300};
+  --color-text-muted: #{$slate-400};
 
   // Borders
-  --color-border: #30415a;
-  --color-border-subtle: #1e354b;
+  --color-border: #{$navy-600};
+  --color-border-subtle: #{$navy-700};
 
   // Semantic
-  --color-success: #22c55e;
-  --color-warning: #f59e0b;
-  --color-error: #ef4444;
-  --color-info: #38bdf8;
+  --color-success: #{$green-500};
+  --color-warning: #{$amber-500};
+  --color-error: #{$red-500};
+  --color-info: #{$sky-400};
+
+  // Shadows (stronger in dark mode so they stay visible on dark backgrounds)
+  --shadow-none: none;
+  --shadow-sm: 0 1px 2px rgb(0 0 0 / 15%);
+  --shadow-md: 0 4px 8px rgb(0 0 0 / 20%);
+  --shadow-lg: 0 8px 16px rgb(0 0 0 / 25%);
+  --shadow-xl: 0 12px 24px rgb(0 0 0 / 30%);
 }

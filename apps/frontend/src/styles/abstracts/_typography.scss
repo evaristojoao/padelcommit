@@ -1,3 +1,5 @@
+@use "functions" as *;
+
 // FONT FAMILIES
 
 $font-family-display: "Cormorant Garamond", serif;
@@ -5,15 +7,15 @@ $font-family-sans: "Manrope", sans-serif;
 
 // FONT SIZES
 
-$font-size-xs: 12px;
-$font-size-sm: 14px;
-$font-size-md: 16px;
-$font-size-lg: 18px;
-$font-size-xl: 20px;
-$font-size-2xl: 24px;
-$font-size-3xl: 30px;
-$font-size-4xl: 36px;
-$font-size-5xl: 48px;
+$font-size-xs: to-rem(12px);
+$font-size-sm: to-rem(14px);
+$font-size-md: to-rem(16px);
+$font-size-lg: to-rem(18px);
+$font-size-xl: to-rem(20px);
+$font-size-2xl: to-rem(24px);
+$font-size-3xl: to-rem(30px);
+$font-size-4xl: to-rem(36px);
+$font-size-5xl: to-rem(48px);
 
 // FONT WEIGHTS
 
