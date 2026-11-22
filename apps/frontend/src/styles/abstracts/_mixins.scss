@@ -1,0 +1,53 @@
+@use "sass:map";
+@use "breakpoints" as *;
+@use "spacing" as *;
+
+// RESPOND-TO (mobile-first)
+// Usage: @include respond-to("tablet") { ... }
+
+@mixin respond-to($breakpoint) {
+  @if not map.has-key($breakpoints, $breakpoint) {
+    @error "Unknown breakpoint `#{$breakpoint}`. Use one of: #{map.keys($breakpoints)}.";
+  }
+
+  @media (min-width: map.get($breakpoints, $breakpoint)) {
+    @content;
+  }
+}
+
+// FOCUS RING
+// Same accessible focus style everywhere.
+
+@mixin focus-ring {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 3px;
+}
+
+// VISUALLY HIDDEN
+// Hidden on screen, still read by screen readers.
+
+@mixin visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+// CONTAINER
+// Centered content with a max width and side padding.
+
+@mixin container($max-width: $container-max-width) {
+  width: 100%;
+  max-width: $max-width;
+  margin-inline: auto;
+  padding-inline: $spacing-4;
+
+  @include respond-to("tablet") {
+    padding-inline: $spacing-6;
+  }
+}

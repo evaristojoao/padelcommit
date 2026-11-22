@@ -1,0 +1,8 @@
+@use "../abstracts" as *;
+
+// UTILITIES
+// Single-purpose helper classes to use directly in HTML.
+
+.visually-hidden {
+  @include visually-hidden;
+}
