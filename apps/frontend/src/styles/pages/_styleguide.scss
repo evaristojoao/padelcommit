@@ -1,0 +1,106 @@
+@use "../abstracts" as *;
+
+// STYLE GUIDE PAGE
+// Internal reference page to check tokens and components.
+
+$sg-colors: (
+  "background",
+  "surface",
+  "surface-elevated",
+  "primary",
+  "primary-hover",
+  "primary-text",
+  "accent",
+  "text-primary",
+  "text-secondary",
+  "text-muted",
+  "border",
+  "border-subtle",
+  "success",
+  "warning",
+  "error",
+  "info"
+);
+
+$sg-shadows: ("sm", "md", "lg", "xl");
+
+// LAYOUT
+
+.sg {
+  @include container;
+  padding-block: $spacing-12;
+}
+
+.sg__header,
+.sg__section {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-6;
+  margin-bottom: $spacing-16;
+}
+
+.sg__header {
+  gap: $spacing-2;
+}
+
+.sg__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: $spacing-4;
+  list-style: none;
+
+  @include respond-to("tablet") {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  @include respond-to("desktop") {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}
+
+.sg__stack {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: $spacing-4;
+}
+
+// COLOR SWATCHES
+
+.sg-swatch {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-2;
+  font-size: $font-size-xs;
+}
+
+.sg-swatch__color {
+  height: to-rem(64px);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: $radius-lg;
+}
+
+// One modifier per color token: .sg-swatch--primary, .sg-swatch--accent…
+@each $name in $sg-colors {
+  .sg-swatch--#{$name} .sg-swatch__color {
+    background-color: var(--color-#{$name});
+  }
+}
+
+// SHADOWS
+
+.sg-shadow {
+  display: flex;
+  align-items: flex-end;
+  height: to-rem(80px);
+  padding: $spacing-3;
+  font-size: $font-size-xs;
+  background-color: var(--color-surface);
+  border-radius: $radius-lg;
+}
+
+@each $size in $sg-shadows {
+  .sg-shadow--#{$size} {
+    box-shadow: var(--shadow-#{$size});
+  }
+}
