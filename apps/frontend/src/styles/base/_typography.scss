@@ -102,10 +102,7 @@ a {
 
 // FORM ELEMENTS
 // Font inheritance is handled by `font: inherit` in _reset.scss.
-
-button {
-  font-weight: $font-weight-semibold;
-}
+// TODO: move to the Form controls component (2.10).
 
 input,
 textarea,

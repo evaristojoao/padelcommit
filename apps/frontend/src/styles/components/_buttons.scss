@@ -1,0 +1,67 @@
+@use "../abstracts" as *;
+
+// BUTTON
+// Usage: <button class="btn btn--primary">…</button>
+// Variants: --primary, --outline. Optional icon: <svg class="btn__icon">.
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: $spacing-2;
+  min-height: to-rem(44px); // minimum touch target size
+  padding-inline: $spacing-5;
+
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semibold;
+  line-height: 1;
+  white-space: nowrap;
+  text-decoration: none;
+
+  border: 1px solid transparent; // keeps both variants the same size
+  border-radius: $radius-full;
+
+  transition:
+    background-color 150ms ease,
+    border-color 150ms ease,
+    color 150ms ease;
+
+  &:focus-visible {
+    @include focus-ring;
+  }
+
+  &:disabled {
+    opacity: 0.5;
+  }
+}
+
+// ICON
+// Sized in em so it follows the button's font size.
+// The SVG uses stroke="currentColor", so it takes the text color.
+
+.btn__icon {
+  flex-shrink: 0;
+  width: 1.25em;
+  height: 1.25em;
+}
+
+// VARIANTS
+
+.btn--primary {
+  color: var(--color-primary-text);
+  background-color: var(--color-primary);
+
+  &:hover:not(:disabled) {
+    background-color: var(--color-primary-hover);
+  }
+}
+
+.btn--outline {
+  color: var(--color-text-primary);
+  background-color: transparent;
+  border-color: var(--color-border-strong);
+
+  &:hover:not(:disabled) {
+    border-color: var(--color-primary);
+  }
+}

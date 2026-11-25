@@ -1,138 +1,156 @@
 <!doctype html>
 <html lang="pt-PT">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>PadelCommit — Style Guide</title>
-    <script type="module" src="./src/main.js"></script>
-  </head>
-  <body>
-    <main class="sg">
-      <!-- HEADER -->
-      <header class="sg__header">
-        <p class="label">Design System</p>
-        <h1>PadelCommit</h1>
-        <p>Referência visual dos tokens e componentes.</p>
-      </header>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PadelCommit — Style Guide</title>
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body>
+  <main class="sg">
+    <!-- HEADER -->
+    <header class="sg__header">
+      <p class="label">Design System</p>
+      <h1>PadelCommit</h1>
+      <p>Referência visual dos tokens e componentes.</p>
+    </header>
 
-      <!-- COLORS -->
-      <section class="sg__section" aria-labelledby="sg-colors">
-        <h2 id="sg-colors">Cores</h2>
-        <ul class="sg__grid">
-          <li class="sg-swatch sg-swatch--background">
-            <span class="sg-swatch__color"></span>
-            <code>--color-background</code>
-          </li>
-          <li class="sg-swatch sg-swatch--surface">
-            <span class="sg-swatch__color"></span>
-            <code>--color-surface</code>
-          </li>
-          <li class="sg-swatch sg-swatch--surface-elevated">
-            <span class="sg-swatch__color"></span>
-            <code>--color-surface-elevated</code>
-          </li>
-          <li class="sg-swatch sg-swatch--primary">
-            <span class="sg-swatch__color"></span>
-            <code>--color-primary</code>
-          </li>
-          <li class="sg-swatch sg-swatch--primary-hover">
-            <span class="sg-swatch__color"></span>
-            <code>--color-primary-hover</code>
-          </li>
-          <li class="sg-swatch sg-swatch--primary-text">
-            <span class="sg-swatch__color"></span>
-            <code>--color-primary-text</code>
-          </li>
-          <li class="sg-swatch sg-swatch--accent">
-            <span class="sg-swatch__color"></span>
-            <code>--color-accent</code>
-          </li>
-          <li class="sg-swatch sg-swatch--text-primary">
-            <span class="sg-swatch__color"></span>
-            <code>--color-text-primary</code>
-          </li>
-          <li class="sg-swatch sg-swatch--text-secondary">
-            <span class="sg-swatch__color"></span>
-            <code>--color-text-secondary</code>
-          </li>
-          <li class="sg-swatch sg-swatch--text-muted">
-            <span class="sg-swatch__color"></span>
-            <code>--color-text-muted</code>
-          </li>
-          <li class="sg-swatch sg-swatch--border">
-            <span class="sg-swatch__color"></span>
-            <code>--color-border</code>
-          </li>
-          <li class="sg-swatch sg-swatch--border-subtle">
-            <span class="sg-swatch__color"></span>
-            <code>--color-border-subtle</code>
-          </li>
-          <li class="sg-swatch sg-swatch--success">
-            <span class="sg-swatch__color"></span>
-            <code>--color-success</code>
-          </li>
-          <li class="sg-swatch sg-swatch--warning">
-            <span class="sg-swatch__color"></span>
-            <code>--color-warning</code>
-          </li>
-          <li class="sg-swatch sg-swatch--error">
-            <span class="sg-swatch__color"></span>
-            <code>--color-error</code>
-          </li>
-          <li class="sg-swatch sg-swatch--info">
-            <span class="sg-swatch__color"></span>
-            <code>--color-info</code>
-          </li>
-        </ul>
-      </section>
+    <!-- COLORS -->
+    <section class="sg__section" aria-labelledby="sg-colors">
+      <h2 id="sg-colors">Cores</h2>
+      <ul class="sg__grid">
+        <li class="sg-swatch sg-swatch--background">
+          <span class="sg-swatch__color"></span>
+          <code>--color-background</code>
+        </li>
+        <li class="sg-swatch sg-swatch--surface">
+          <span class="sg-swatch__color"></span>
+          <code>--color-surface</code>
+        </li>
+        <li class="sg-swatch sg-swatch--surface-elevated">
+          <span class="sg-swatch__color"></span>
+          <code>--color-surface-elevated</code>
+        </li>
+        <li class="sg-swatch sg-swatch--primary">
+          <span class="sg-swatch__color"></span>
+          <code>--color-primary</code>
+        </li>
+        <li class="sg-swatch sg-swatch--primary-hover">
+          <span class="sg-swatch__color"></span>
+          <code>--color-primary-hover</code>
+        </li>
+        <li class="sg-swatch sg-swatch--primary-text">
+          <span class="sg-swatch__color"></span>
+          <code>--color-primary-text</code>
+        </li>
+        <li class="sg-swatch sg-swatch--accent">
+          <span class="sg-swatch__color"></span>
+          <code>--color-accent</code>
+        </li>
+        <li class="sg-swatch sg-swatch--text-primary">
+          <span class="sg-swatch__color"></span>
+          <code>--color-text-primary</code>
+        </li>
+        <li class="sg-swatch sg-swatch--text-secondary">
+          <span class="sg-swatch__color"></span>
+          <code>--color-text-secondary</code>
+        </li>
+        <li class="sg-swatch sg-swatch--text-muted">
+          <span class="sg-swatch__color"></span>
+          <code>--color-text-muted</code>
+        </li>
+        <li class="sg-swatch sg-swatch--border-strong">
+          <span class="sg-swatch__color"></span>
+          <code>--color-border-strong</code>
+        </li>
+        <li class="sg-swatch sg-swatch--border">
+          <span class="sg-swatch__color"></span>
+          <code>--color-border</code>
+        </li>
+        <li class="sg-swatch sg-swatch--border-subtle">
+          <span class="sg-swatch__color"></span>
+          <code>--color-border-subtle</code>
+        </li>
+        <li class="sg-swatch sg-swatch--success">
+          <span class="sg-swatch__color"></span>
+          <code>--color-success</code>
+        </li>
+        <li class="sg-swatch sg-swatch--warning">
+          <span class="sg-swatch__color"></span>
+          <code>--color-warning</code>
+        </li>
+        <li class="sg-swatch sg-swatch--error">
+          <span class="sg-swatch__color"></span>
+          <code>--color-error</code>
+        </li>
+        <li class="sg-swatch sg-swatch--info">
+          <span class="sg-swatch__color"></span>
+          <code>--color-info</code>
+        </li>
+      </ul>
+    </section>
 
-      <!-- TYPOGRAPHY -->
-      <section class="sg__section" aria-labelledby="sg-typography">
-        <h2 id="sg-typography">Tipografia</h2>
-        <div class="sg__stack">
-          <p class="label">Terça, 11 de novembro</p>
-          <h1>Bom jogo, João!</h1>
-          <h2>Próximos jogos</h2>
-          <h3>Heading 3 — Manrope</h3>
-          <h4>Heading 4 — Manrope</h4>
-          <h5>Heading 5 — Manrope</h5>
-          <h6>Heading 6 — Manrope</h6>
-          <span class="heading-editorial">Heading editorial</span>
-          <p>Parágrafo: texto secundário em Manrope, com o tamanho base.</p>
-          <small>Small: texto de apoio em cor muted.</small>
-          <a href="#">Link de exemplo</a>
-        </div>
-      </section>
+    <!-- TYPOGRAPHY -->
+    <section class="sg__section" aria-labelledby="sg-typography">
+      <h2 id="sg-typography">Tipografia</h2>
+      <div class="sg__stack">
+        <p class="label">Terça, 11 de novembro</p>
+        <h1>Bom jogo, João!</h1>
+        <h2>Próximos jogos</h2>
+        <h3>Heading 3 — Manrope</h3>
+        <h4>Heading 4 — Manrope</h4>
+        <h5>Heading 5 — Manrope</h5>
+        <h6>Heading 6 — Manrope</h6>
+        <span class="heading-editorial">Heading editorial</span>
+        <p>Parágrafo: texto secundário em Manrope, com o tamanho base.</p>
+        <small>Small: texto de apoio em cor muted.</small>
+        <a href="#">Link de exemplo</a>
+      </div>
+    </section>
 
-      <!-- SHADOWS -->
-      <section class="sg__section" aria-labelledby="sg-shadows">
-        <h2 id="sg-shadows">Sombras</h2>
-        <ul class="sg__grid">
-          <li class="sg-shadow sg-shadow--sm"><code>--shadow-sm</code></li>
-          <li class="sg-shadow sg-shadow--md"><code>--shadow-md</code></li>
-          <li class="sg-shadow sg-shadow--lg"><code>--shadow-lg</code></li>
-          <li class="sg-shadow sg-shadow--xl"><code>--shadow-xl</code></li>
-        </ul>
-      </section>
+    <!-- SHADOWS -->
+    <section class="sg__section" aria-labelledby="sg-shadows">
+      <h2 id="sg-shadows">Sombras</h2>
+      <ul class="sg__grid">
+        <li class="sg-shadow sg-shadow--sm"><code>--shadow-sm</code></li>
+        <li class="sg-shadow sg-shadow--md"><code>--shadow-md</code></li>
+        <li class="sg-shadow sg-shadow--lg"><code>--shadow-lg</code></li>
+        <li class="sg-shadow sg-shadow--xl"><code>--shadow-xl</code></li>
+      </ul>
+    </section>
 
-      <!-- UTILITIES -->
-      <section class="sg__section" aria-labelledby="sg-utilities">
-        <h2 id="sg-utilities">Utilitários</h2>
-        <div class="sg__stack">
-          <button type="button">Testar foco (carrega em Tab)</button>
-          <p>
-            A seguir a esta frase há um texto com a classe
-            <code>.visually-hidden</code>: não se vê, mas os leitores de ecrã lêem-no.
-            <span class="visually-hidden">Texto escondido</span>
-          </p>
-        </div>
-      </section>
+    <!-- UTILITIES -->
+    <section class="sg__section" aria-labelledby="sg-utilities">
+      <h2 id="sg-utilities">Utilitários</h2>
+      <div class="sg__stack">
+        <button class="btn btn--outline" type="button">Testar foco (carrega em Tab)</button>
+        <p>
+          A seguir a esta frase há um texto com a classe
+          <code>.visually-hidden</code>: não se vê, mas os leitores de ecrã leem-no.
+          <span class="visually-hidden">Texto escondido</span>
+        </p>
+      </div>
+    </section>
 
-      <!-- COMPONENTS -->
-      <section class="sg__section" aria-labelledby="sg-components">
-        <h2 id="sg-components">Componentes</h2>
-        <p>Os componentes entram aqui a partir da Task 2.8.</p>
-      </section>
-    </main>
-  </body>
+    <!-- COMPONENTS -->
+    <section class="sg__section" aria-labelledby="sg-components">
+      <h2 id="sg-components">Componentes</h2>
+      <h3>Button</h3>
+      <div class="sg__row">
+        <button class="btn btn--primary" type="button">
+          <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14" />
+            <path d="M12 5v14" />
+          </svg>
+          Criar jogo
+        </button>
+        <button class="btn btn--primary" type="button">Confirmar</button>
+        <button class="btn btn--outline" type="button">Cancelar</button>
+        <button class="btn btn--primary" type="button" disabled>Desativado</button>
+        <button class="btn btn--outline" type="button" disabled>Desativado</button>
+      </div>
+    </section>
+  </main>
+</body>
 </html>
