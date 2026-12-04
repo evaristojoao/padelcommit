@@ -1,3 +1,4 @@
+@use "sass:color";
 @use "../abstracts" as *;
 
 // THEMES
@@ -21,6 +22,10 @@
   --color-primary-hover: #{$blue-400};
   --color-primary-text: #{$navy-950};
   --color-accent: #{$blue-400};
+
+  // Soft backgrounds (badges, highlights)
+  --color-primary-soft: #{color.change($blue-500, $alpha: 0.18)};
+  --color-neutral-soft: #{color.change($slate-400, $alpha: 0.15)};
 
   // Text
   --color-text-primary: #{$white};

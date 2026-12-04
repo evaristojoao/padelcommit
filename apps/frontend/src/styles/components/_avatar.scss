@@ -1,0 +1,38 @@
+@use "../abstracts" as *;
+
+// AVATAR
+// Circle with the user's initials.
+// Usage: <span class="avatar">JE</span>
+// Sizes: --sm (32px), default (40px), --lg (48px).
+
+.avatar {
+  display: inline-flex;
+  flex-shrink: 0; // never squashed inside a flex row
+  align-items: center;
+  justify-content: center;
+  width: to-rem(40px);
+  height: to-rem(40px);
+
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semibold;
+  color: var(--color-text-primary);
+  text-transform: uppercase;
+  user-select: none;
+
+  background-color: var(--color-surface-elevated);
+  border-radius: $radius-full;
+}
+
+// SIZES
+
+.avatar--sm {
+  width: to-rem(32px);
+  height: to-rem(32px);
+  font-size: $font-size-xs;
+}
+
+.avatar--lg {
+  width: to-rem(48px);
+  height: to-rem(48px);
+  font-size: $font-size-md;
+}

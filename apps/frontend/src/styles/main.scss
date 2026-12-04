@@ -3,6 +3,9 @@
 @use "base/reset";
 @use "base/base";
 @use "base/typography";
-@use "./components/buttons";
+@use "components/buttons";
+@use "components/icon-button";
+@use "components/badge";
+@use "components/avatar";
 @use "pages/styleguide";
 @use "base/utilities";

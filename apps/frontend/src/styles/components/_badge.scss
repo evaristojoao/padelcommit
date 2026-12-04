@@ -1,0 +1,38 @@
+@use "../abstracts" as *;
+
+// BADGE
+// Small status pill, e.g. "Confirmado", "Pendente".
+// Usage: <span class="badge badge--primary">…</span>
+// Variants describe the tone, not the status, so they can be reused.
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: $spacing-1;
+  padding: $spacing-1 $spacing-3;
+
+  font-size: $font-size-xs;
+  font-weight: $font-weight-semibold;
+  line-height: $line-height-normal;
+  white-space: nowrap;
+
+  border-radius: $radius-full;
+}
+
+.badge__icon {
+  flex-shrink: 0;
+  width: 1.2em;
+  height: 1.2em;
+}
+
+// VARIANTS
+
+.badge--primary {
+  color: var(--color-accent);
+  background-color: var(--color-primary-soft);
+}
+
+.badge--neutral {
+  color: var(--color-text-secondary);
+  background-color: var(--color-neutral-soft);
+}

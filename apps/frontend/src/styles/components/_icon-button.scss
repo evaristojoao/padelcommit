@@ -1,0 +1,50 @@
+@use "../abstracts" as *;
+
+// ICON BUTTON
+// Button with only an icon, e.g. search and notifications.
+// Always needs an accessible name (aria-label or .visually-hidden text).
+// Usage: <button class="icon-btn" aria-label="…"><svg class="icon-btn__icon">…</svg></button>
+
+.icon-btn {
+  position: relative; // anchor for the notification dot
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: to-rem(44px); // minimum touch target size
+  height: to-rem(44px);
+
+  color: var(--color-text-primary);
+  background-color: transparent;
+  border: 0;
+  border-radius: $radius-full;
+
+  transition: background-color 150ms ease;
+
+  &:hover {
+    background-color: var(--color-surface);
+  }
+
+  &:focus-visible {
+    @include focus-ring;
+  }
+}
+
+.icon-btn__icon {
+  width: to-rem(22px);
+  height: to-rem(22px);
+}
+
+// NOTIFICATION DOT
+// The ring uses the page background so the dot stands out from the icon.
+
+.icon-btn__dot {
+  position: absolute;
+  top: to-rem(10px);
+  right: to-rem(11px);
+  width: to-rem(8px);
+  height: to-rem(8px);
+
+  background-color: var(--color-primary);
+  border-radius: $radius-full;
+  box-shadow: 0 0 0 2px var(--color-background);
+}

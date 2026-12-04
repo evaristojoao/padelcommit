@@ -47,6 +47,14 @@
           <span class="sg-swatch__color"></span>
           <code>--color-accent</code>
         </li>
+        <li class="sg-swatch sg-swatch--primary-soft">
+          <span class="sg-swatch__color"></span>
+          <code>--color-primary-soft</code>
+        </li>
+        <li class="sg-swatch sg-swatch--neutral-soft">
+          <span class="sg-swatch__color"></span>
+          <code>--color-neutral-soft</code>
+        </li>
         <li class="sg-swatch sg-swatch--text-primary">
           <span class="sg-swatch__color"></span>
           <code>--color-text-primary</code>
@@ -149,6 +157,52 @@
         <button class="btn btn--outline" type="button">Cancelar</button>
         <button class="btn btn--primary" type="button" disabled>Desativado</button>
         <button class="btn btn--outline" type="button" disabled>Desativado</button>
+      </div>
+
+      <h3>Icon button</h3>
+      <div class="sg__row">
+        <button class="icon-btn" type="button" aria-label="Pesquisar">
+          <svg class="icon-btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8" />
+            <path d="m21 21-4.3-4.3" />
+          </svg>
+        </button>
+        <button class="icon-btn" type="button" aria-label="Notificações, há notificações por ler">
+          <svg class="icon-btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M10.268 21a2 2 0 0 0 3.464 0" />
+            <path
+              d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326" />
+          </svg>
+          <span class="icon-btn__dot"></span>
+        </button>
+      </div>
+
+      <h3>Badge</h3>
+      <div class="sg__row">
+        <span class="badge badge--primary">
+          <svg class="badge__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 6 9 17l-5-5" />
+          </svg>
+          Confirmado
+        </span>
+        <span class="badge badge--neutral">
+          <svg class="badge__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10" />
+            <path d="M12 6v6l4 2" />
+          </svg>
+          Pendente
+        </span>
+      </div>
+
+      <h3>Avatar</h3>
+      <div class="sg__row">
+        <span class="avatar avatar--sm" role="img" aria-label="João Eugénio">JE</span>
+        <span class="avatar" role="img" aria-label="João Eugénio">JE</span>
+        <span class="avatar avatar--lg" role="img" aria-label="João Eugénio">JE</span>
       </div>
     </section>
   </main>
