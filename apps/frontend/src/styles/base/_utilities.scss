@@ -6,3 +6,8 @@
 .visually-hidden {
   @include visually-hidden;
 }
+
+// Removes bullets from a list used for layout (e.g. list items in a panel).
+.list-reset {
+  list-style: none;
+}

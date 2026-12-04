@@ -1,0 +1,130 @@
+@use "../abstracts" as *;
+
+// LIST ITEM
+// Row with a date block, texts, optional badge and a chevron,
+// like the "Próximos jogos" rows in the mockup.
+// The whole row is clickable through .list-item__link (stretched link).
+
+.list-item {
+  position: relative; // anchor for the stretched link
+  display: flex;
+  align-items: center;
+  gap: $spacing-4;
+  padding-block: $spacing-3;
+  border-bottom: 1px solid var(--color-border-subtle);
+
+  &:last-child {
+    border-bottom: 0;
+  }
+}
+
+// DATE BLOCK ("TER / 11 / NOV" in the mockup, "ANO / 1969" here)
+
+.list-item__date {
+  display: flex;
+  flex-shrink: 0;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: to-rem(60px);
+  height: to-rem(64px);
+
+  background-color: var(--color-surface-elevated);
+  border-radius: $radius-lg;
+}
+
+.list-item__date-label {
+  font-size: $font-size-xs;
+  font-weight: $font-weight-semibold;
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+}
+
+.list-item__date-value {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-bold;
+  line-height: $line-height-tight;
+  color: var(--color-text-primary);
+}
+
+// TEXTS
+
+.list-item__content {
+  flex: 1;
+  min-width: 0; // lets long titles shrink instead of pushing the chevron out
+}
+
+.list-item__eyebrow {
+  font-size: $font-size-xs;
+  color: var(--color-text-secondary);
+}
+
+// The title is an h3; only the size changes for list rows.
+.list-item__title {
+  font-size: $font-size-md;
+  transition: color 150ms ease;
+}
+
+.list-item__meta {
+  display: flex;
+  align-items: center;
+  gap: $spacing-1;
+  margin-top: $spacing-1;
+
+  font-size: $font-size-xs;
+  color: var(--color-text-muted);
+}
+
+.list-item__meta-icon {
+  flex-shrink: 0;
+  width: 1.1em;
+  height: 1.1em;
+}
+
+// LINK
+// The ::after covers the whole row, so the row is clickable
+// while the page keeps a single, meaningful link per item.
+
+.list-item__link {
+  color: inherit;
+  text-decoration: none;
+
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+  }
+
+  &:hover {
+    text-decoration: none;
+  }
+
+  &:focus-visible {
+    outline: none; // the focus ring is drawn on the whole row instead
+  }
+}
+
+.list-item__chevron {
+  flex-shrink: 0;
+  width: to-rem(18px);
+  height: to-rem(18px);
+  color: var(--color-text-secondary);
+  transition: transform 150ms ease;
+}
+
+// STATES (only when the row has a link)
+
+.list-item:has(.list-item__link):hover {
+  .list-item__title {
+    color: var(--color-accent);
+  }
+
+  .list-item__chevron {
+    transform: translateX(3px);
+  }
+}
+
+.list-item:has(.list-item__link:focus-visible) {
+  @include focus-ring;
+  border-radius: $radius-lg;
+}

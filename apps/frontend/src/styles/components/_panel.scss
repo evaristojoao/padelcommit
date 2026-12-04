@@ -1,0 +1,47 @@
+@use "../abstracts" as *;
+
+// PANEL
+// Container with an editorial title and an optional link on the right,
+// like "Próximos jogos · Ver calendário →" in the mockup.
+// Usage: <section class="panel"><header class="panel__header">…</header>…</section>
+
+.panel {
+  padding: $spacing-5;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: $radius-2xl;
+
+  @include respond-to("tablet") {
+    padding: $spacing-6;
+  }
+}
+
+.panel__header {
+  display: flex;
+  flex-wrap: wrap; // the link drops below the title on narrow screens
+  align-items: baseline;
+  justify-content: space-between;
+  gap: $spacing-2 $spacing-4;
+  margin-bottom: $spacing-4;
+}
+
+// The title is an h2, so it already uses Cormorant italic.
+// Only the size changes: panels are smaller than page titles.
+.panel__title {
+  font-size: $font-size-3xl;
+}
+
+.panel__link {
+  display: inline-flex;
+  align-items: center;
+  gap: $spacing-1;
+
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semibold;
+  color: var(--color-accent);
+}
+
+.panel__link-icon {
+  width: 1.1em;
+  height: 1.1em;
+}
